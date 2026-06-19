@@ -1,0 +1,1 @@
+export default function({pokemon,onSelect}){return <div className='card'><img loading='lazy' src={pokemon.sprites.other['official-artwork'].front_default}/><h3>#{pokemon.id} {pokemon.name}</h3><div>{pokemon.types.map(t=><span key={t.slot} className='badge'>{t.type.name}</span>)}</div><button onClick={()=>onSelect(pokemon)}>Ver más</button></div>}

@@ -1,0 +1,1 @@
+import {useContext} from 'react';import {ThemeContext} from '../contexts/ThemeContext';export default function(){const {theme,toggleTheme}=useContext(ThemeContext);return <button onClick={toggleTheme}>{theme==='light'?'🌙':'☀️'}</button>}

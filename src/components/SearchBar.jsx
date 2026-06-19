@@ -1,0 +1,1 @@
+export default function({value,onChange}){return <input placeholder='Buscar Pokémon...' value={value} onChange={e=>onChange(e.target.value)}/>;}

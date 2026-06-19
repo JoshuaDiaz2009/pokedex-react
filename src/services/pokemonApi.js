@@ -1,0 +1,1 @@
+const B='https://pokeapi.co/api/v2';export const fetchList=async(o,l=20)=>(await fetch(`${B}/pokemon?offset=${o}&limit=${l}`)).json();export const fetchDetails=async(n)=>(await fetch(`${B}/pokemon/${n}`)).json();

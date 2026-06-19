@@ -1,0 +1,1 @@
+import {useRef,useEffect} from 'react';export default function useInfiniteScroll(cb,loading,hasMore){const ref=useRef();useEffect(()=>{if(loading)return;const o=new IntersectionObserver(e=>{if(e[0].isIntersecting&&hasMore)cb()});if(ref.current)o.observe(ref.current);return()=>o.disconnect()},[loading,hasMore]);return ref;}

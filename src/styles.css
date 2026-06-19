@@ -1,0 +1,15 @@
+
+:root{--bg:#fff;--text:#000} [data-theme='dark']{--bg:#121212;--text:#fff}
+body{background:var(--bg);color:var(--text);font-family:Arial;margin:0}
+.container{padding:20px}.top{display:flex;justify-content:space-between}
+input{padding:12px;width:100%;max-width:500px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:20px}
+.card{padding:16px;border-radius:20px;background:rgba(255,255,255,.15);backdrop-filter:blur(10px);box-shadow:0 2px 8px rgba(0,0,0,.2);transition:.3s}
+.card:hover{transform:scale(1.03)}
+.card img{width:100%;height:180px;object-fit:contain}
+.badge{padding:4px 8px;border-radius:8px;background:#ddd;margin:2px;display:inline-block}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+.modal{background:var(--bg);padding:20px;border-radius:20px;width:500px;max-width:90%}
+.progress{height:10px;background:#ccc}.fill{height:10px;background:#4caf50}
+.skeleton{height:280px;background:linear-gradient(90deg,#eee,#ddd,#eee);background-size:200% 100%;animation:shimmer 1.5s infinite}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
